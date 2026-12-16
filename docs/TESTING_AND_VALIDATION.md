@@ -11,7 +11,7 @@
 | 단위·통합·에이전트 테스트 | `npm test` (`Vitest 5.1.2`) | **PASS (`7/7` 테스트, 에이전트 `24/24`)** | 코어 엔진 6건 + 에이전트 24문항 벤치마크 100.0% |
 | Python 검증 연구 (A·B·C) | `python research/run_validation_studies.py` | **PASS** | 출처 ID 등록 `100.0%`, 원문 URL `94.3%`, 교차검증 출처 `88.6%`, 교차검증 출처 보유 기업 `90.9%`, 완성도 `82.7%`, 재무 `6/6` |
 | 커스텀 스킬 품질 감사 | `python skills/research-quality-audit/scripts/audit_db.py` | **PASS** | 깨진 출처 `0건`, 수치 충돌 `0건`, 홈페이지·아카이브 2건(`SRC-001`, `SRC-013`) 및 단독 출처 2건(`SRC-002`, `SRC-016`) 분리 |
-| A4 산업분석 PDF 생성 | `python scripts/generate_industry_report_pdf.py` | **PASS (A4 12페이지, 719,358 bytes)** | `MalgunGothic` TrueType 임베딩(`ToUnicode` CMap 4개), 한글 추출 100%, 클릭 가능 `/URI` 하이퍼링크 190개(고유 URL 34개) |
+| A4 산업분석 PDF 생성 | `python scripts/generate_industry_report_pdf.py` | **PASS (A4 12페이지, 719,358 bytes)** | `MalgunGothic` TrueType 임베딩(`ToUnicode` CMap 4개), 한글 추출 100%, 클릭 가능 `/URI` 하이퍼링크 209개(고유 URL 34개) |
 
 ## 2. 실제 브라우저 전수 기능 및 반응형 검증 (`http://localhost:3200`)
 프로덕션 빌드 서버(`npm run start -- -p 3200`)를 띄워 실제 브라우저 환경에서 **전체 13개 메뉴, 업로드·중복·오류 차단, 동적 계산, 보고서 다운로드, 모바일 뷰포트**를 직접 실행 검증했습니다.
@@ -31,7 +31,7 @@
 
 ## 3. 테스트 실행 중 발견·수정한 실제 결함
 1. **에이전트 라우팅 3건 교정 (`src/lib/research-agent.ts`):** 최초 24문항 실행 시 21/24 통과 → ① "로보틱스 분야" 질의가 두산로보틱스 계열사 시너지로 오분류된 버그, ② "Dexterity 투자 검토 리스크" 질의가 투자 이력 분기에 선매칭된 버그, ③ 미등록 기업 안내 문구 통일 수정 후 **24/24 (100%)** 달성.
-2. **PDF 한글 텍스트 추출 불가 및 클릭 링크 0개 교정 (`scripts/generate_industry_report_pdf.py`):** 기존 Matplotlib 기반 PDF에서 한글 텍스트 검색·복사가 불가하고 `/URI` 하이퍼링크가 0개였던 문제를 HTML5 + CSS `@page A4` + Headless Chromium PDF 생성 구조로 전면 교체하여 한글 TrueType 임베딩(`ToUnicode`) 및 클릭 가능 `/URI` 하이퍼링크 **190개** 확보(A4 12페이지).
+2. **PDF 한글 텍스트 추출 불가 및 클릭 링크 0개 교정 (`scripts/generate_industry_report_pdf.py`):** 기존 Matplotlib 기반 PDF에서 한글 텍스트 검색·복사가 불가하고 `/URI` 하이퍼링크가 0개였던 문제를 HTML5 + CSS `@page A4` + Headless Chromium PDF 생성 구조로 전면 교체하여 한글 TrueType 임베딩(`ToUnicode`) 및 클릭 가능 `/URI` 하이퍼링크 **209개** 확보(A4 12페이지).
 3. **스크린샷 매핑 불일치 교정 (`screenshots/`):** 13장 전수 시각 검수 중 `04`·`05`·`06`·`07`·`09`·`11`번 파일 매핑 밀림을 발견해 4개 화면을 데스크톱 `1280×800`에서 정확히 재촬영하고 13장 전체 1:1 시각 검증 완료.
 
 ## 4. 미실행 항목 (사실 기반 명시)
