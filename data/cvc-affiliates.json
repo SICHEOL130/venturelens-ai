@@ -1,0 +1,88 @@
+{
+  "notice": "공개 사업 자료 기반 예시 계열사 정보이며, 사용자가 다른 CVC 기업·사업부를 직접 추가해 분석할 수 있습니다.",
+  "affiliates": [
+    {
+      "id": "aff-robotics",
+      "groupName": "두산그룹 (공개 자료 기반 예시)",
+      "name": "두산로보틱스",
+      "nameEn": "Doosan Robotics",
+      "pillar": "스마트 머신",
+      "coreBusiness": "독자 토크센서 기반 협동로봇(Cobot) 제조, AI·NVIDIA 기반 에이전틱 로봇 OS 개발, 미국 로봇 SI 원엑시아 인수를 통한 글로벌 자동화 솔루션 확장 [SRC-029]",
+      "targetSynergyTags": [
+        "Physical AI",
+        "물류 하역 로봇",
+        "로봇 핸드/그리퍼",
+        "로봇 경로계획",
+        "비전 AI",
+        "월드모델",
+        "휴머노이드"
+      ],
+      "sourceId": "SRC-029"
+    },
+    {
+      "id": "aff-bobcat",
+      "groupName": "두산그룹 (공개 자료 기반 예시)",
+      "name": "두산밥캣",
+      "nameEn": "Doosan Bobcat",
+      "pillar": "스마트 머신",
+      "coreBusiness": "소형 건설장비, 농경·조경장비(GME), 산업차량(지게차 등), 유압부품(모트롤 인수), AI 음성 기반 '잡사이트 컴패니언' 및 충돌회피 시스템 [SRC-029]",
+      "targetSynergyTags": [
+        "물류 하역 로봇",
+        "공간지능",
+        "비전 AI",
+        "월드모델",
+        "웨어러블 로봇",
+        "산업용 AI"
+      ],
+      "sourceId": "SRC-029"
+    },
+    {
+      "id": "aff-enerbility",
+      "groupName": "두산그룹 (공개 자료 기반 예시)",
+      "name": "두산에너빌리티",
+      "nameEn": "Doosan Enerbility",
+      "pillar": "클린에너지",
+      "coreBusiness": "대형 원전·SMR 파운드리(NuScale·X-energy·TerraPower), AI 데이터센터용 대형 가스터빈(미국 빅테크 초도 수출), 수소·해상풍력 주기기 제작 [SRC-029]",
+      "targetSynergyTags": [
+        "핵융합(Fusion)",
+        "장주기 ESS(LDES)",
+        "물리 시뮬레이션",
+        "자율제조",
+        "웨어러블 로봇",
+        "데이터센터 전력 인프라"
+      ],
+      "sourceId": "SRC-029"
+    },
+    {
+      "id": "aff-tesna",
+      "groupName": "두산그룹 (공개 자료 기반 예시)",
+      "name": "두산테스나",
+      "nameEn": "Doosan Tesna",
+      "pillar": "반도체 및 첨단소재",
+      "coreBusiness": "시스템 반도체(AP·CIS·차량용) 웨이퍼 테스트 및 패키징 후공정 서비스, 평택 신공장 증설 [SRC-029]",
+      "targetSynergyTags": [
+        "반도체 광학 계측",
+        "AI 반도체(NPU)",
+        "비전 AI",
+        "산업용 AI"
+      ],
+      "sourceId": "SRC-029"
+    },
+    {
+      "id": "aff-electro",
+      "groupName": "두산그룹 (공개 자료 기반 예시)",
+      "name": "㈜두산 전자BG",
+      "nameEn": "Doosan Electronics BG",
+      "pillar": "반도체 및 첨단소재",
+      "coreBusiness": "AI 가속기용 고부가가치 동박적층판(CCL) 생산·공급 및 해외 생산거점 확충 [SRC-029]",
+      "targetSynergyTags": [
+        "반도체 광학 계측",
+        "물리 시뮬레이션",
+        "AI 반도체(NPU)",
+        "비전 AI",
+        "로봇 경로계획"
+      ],
+      "sourceId": "SRC-029"
+    }
+  ]
+}

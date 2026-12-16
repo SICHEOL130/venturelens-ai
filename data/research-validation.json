@@ -1,0 +1,262 @@
+{
+  "generatedAt": "2026-12-16",
+  "pythonEnvironment": "Python 3.12+ (NumPy, SciPy)",
+  "studyA_dataQuality": {
+    "asOfDate": "2026-12-16",
+    "totalCompanies": 22,
+    "doosanPortfolioCount": 9,
+    "benchmarkPeerCount": 13,
+    "totalFundingRounds": 21,
+    "totalSources": 35,
+    "sourceRegistrationRatePct": 100.0,
+    "sourceCoveragePct": 100.0,
+    "directOriginalUrlRatePct": 94.3,
+    "verifiedSourceRatePct": 88.6,
+    "companyCrossVerifiedRatePct": 90.9,
+    "companyCrossVerifiedRateDefinition": "교차검증 상태(verified_cross_checked)로 등록된 개별 원문·공시 출처를 1건 이상 보유한 기업의 비율이며, 기업 프로필 내 모든 개별 사실의 검증 정확도를 의미하지 않음",
+    "homepageOrArchiveSourceIds": [
+      "SRC-001",
+      "SRC-013"
+    ],
+    "coreFieldCompletenessPct": 82.7,
+    "duplicateCompanyCount": 0,
+    "duplicateRoundCount": 0,
+    "duplicateRatePct": 0.0,
+    "freshnessWithin24MonthsPct": 71.4,
+    "staleSourceIds": [
+      "SRC-001",
+      "SRC-005",
+      "SRC-006",
+      "SRC-008",
+      "SRC-009",
+      "SRC-012",
+      "SRC-013",
+      "SRC-016",
+      "SRC-030",
+      "SRC-032"
+    ],
+    "numericConflictCount": 0
+  },
+  "studyB_evaluationSensitivity": {
+    "missingHandlingPolicy": "N/A 항목에 임의 중간 점수 미부여, 확인 가능 가중치 합으로 정규화하고 근거 확보율(%) 별도 표기",
+    "companiesWithMissingFinancials": 21,
+    "meanEvidenceCoveragePct": 84.1,
+    "sensitivityScenarios": [
+      {
+        "preset": "Default (Balanced)",
+        "weightSum": 100,
+        "spearmanRhoVsDefault": 1.0,
+        "pValue": 0.0,
+        "top5": [
+          {
+            "rank": 1,
+            "company": "Rebellions",
+            "score": 4.556,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 2,
+            "company": "Dexterity",
+            "score": 4.333,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 3,
+            "company": "Hurotics",
+            "score": 4.278,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 4,
+            "company": "Contoro Robotics",
+            "score": 4.222,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 5,
+            "company": "ROAI",
+            "score": 4.222,
+            "coveragePct": 83.3
+          }
+        ]
+      },
+      {
+        "preset": "CVC Synergy Focus (40%)",
+        "weightSum": 100,
+        "spearmanRhoVsDefault": 0.6894,
+        "pValue": 0.000386,
+        "top5": [
+          {
+            "rank": 1,
+            "company": "Hurotics",
+            "score": 4.474,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 2,
+            "company": "Contoro Robotics",
+            "score": 4.421,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 3,
+            "company": "ROAI",
+            "score": 4.421,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 4,
+            "company": "Superb AI",
+            "score": 4.421,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 5,
+            "company": "Rebellions",
+            "score": 4.421,
+            "coveragePct": 83.3
+          }
+        ]
+      },
+      {
+        "preset": "Deep Tech Focus (40%)",
+        "weightSum": 100,
+        "spearmanRhoVsDefault": 0.5641,
+        "pValue": 0.006248,
+        "top5": [
+          {
+            "rank": 1,
+            "company": "Rebellions",
+            "score": 4.722,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 2,
+            "company": "Dexterity",
+            "score": 4.667,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 3,
+            "company": "Symbotic",
+            "score": 4.6,
+            "coveragePct": 100.0
+          },
+          {
+            "rank": 4,
+            "company": "Boston Dynamics (Stretch)",
+            "score": 4.556,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 5,
+            "company": "AMI Labs",
+            "score": 4.389,
+            "coveragePct": 83.3
+          }
+        ]
+      },
+      {
+        "preset": "Commercial & Financial (50%)",
+        "weightSum": 100,
+        "spearmanRhoVsDefault": 0.528,
+        "pValue": 0.011554,
+        "top5": [
+          {
+            "rank": 1,
+            "company": "Dexterity",
+            "score": 4.625,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 2,
+            "company": "Symbotic",
+            "score": 4.6,
+            "coveragePct": 100.0
+          },
+          {
+            "rank": 3,
+            "company": "Boston Dynamics (Stretch)",
+            "score": 4.5,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 4,
+            "company": "Rebellions",
+            "score": 4.5,
+            "coveragePct": 83.3
+          },
+          {
+            "rank": 5,
+            "company": "Hurotics",
+            "score": 4.188,
+            "coveragePct": 83.3
+          }
+        ]
+      }
+    ]
+  },
+  "studyC_financialVerification": {
+    "totalTestCases": 6,
+    "passedCount": 6,
+    "passRatePct": 100.0,
+    "cases": [
+      {
+        "case": "Base Case Analytical Match",
+        "passed": true,
+        "computed": {
+          "revGrowthPct": 100.0,
+          "grossMarginPct": 55.0,
+          "runwayMonths": 72.0,
+          "breakEvenRevenue": 10000000,
+          "moic": 5.85,
+          "irrPct": 42.37
+        },
+        "expected": {
+          "revGrowthPct": 100.0,
+          "grossMarginPct": 55.0,
+          "runwayMonths": 72.0,
+          "breakEvenRevenue": 10000000,
+          "moic": 5.85,
+          "irrPct": 42.37
+        }
+      },
+      {
+        "case": "Bull Case MOIC & IRR",
+        "passed": true,
+        "computed": {
+          "revGrowthPct": 200.0,
+          "grossMarginPct": 60.0,
+          "runwayMonths": 180.0,
+          "breakEvenRevenue": 10000000,
+          "moic": 14.08,
+          "irrPct": 69.72
+        }
+      },
+      {
+        "case": "Bear Case MOIC & IRR",
+        "passed": true,
+        "computed": {
+          "revGrowthPct": 20.0,
+          "grossMarginPct": 40.0,
+          "runwayMonths": 45.0,
+          "breakEvenRevenue": 14500000,
+          "moic": 1.14,
+          "irrPct": 2.17
+        }
+      },
+      {
+        "case": "Zero Prior Revenue (Div-by-Zero Safe)",
+        "passed": true
+      },
+      {
+        "case": "Profitable Net Burn <= 0 (Infinite Runway)",
+        "passed": true
+      },
+      {
+        "case": "Invalid Variable Cost Ratio >= 1 (Safe BEP)",
+        "passed": true
+      }
+    ]
+  }
+}

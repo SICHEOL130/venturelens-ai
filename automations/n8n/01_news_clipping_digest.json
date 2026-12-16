@@ -1,0 +1,111 @@
+{
+  "name": "VentureLens — 01. 기술 및 투자 뉴스클리핑 자동화 (Template)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1
+            }
+          ]
+        }
+      },
+      "id": "trigger-1",
+      "name": "Schedule / Manual Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        260
+      ],
+      "notes": "RSS/뉴스 API 수집 → 동일 사건 중복 제거 → 10종 투자 분류 → Slack/이메일 초안 발송 (외부 API/인증 사용자 설정 필요)"
+    },
+    {
+      "parameters": {
+        "url": "={{$env.VENTURELENS_API_BASE || 'http://localhost:3000'}}/api/agent",
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"query\": \"자료가 부족한 기업을 알려줘.\"}"
+      },
+      "id": "http-2",
+      "name": "Call VentureLens Deterministic Agent",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = $input.first().json;\nreturn [{ json: { title: 'VentureLens — 01. 기술 및 투자 뉴스클리핑 자동화 (Template)', summary: data.summary, facts: (data.verifiedFacts || []).join('\\n'), sources: (data.citedSourceIds || []).join(', ') } }];"
+      },
+      "id": "code-3",
+      "name": "Structure & Audit Output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "text": "={{$json.title + '\\n\\n' + $json.summary + '\\n\\nSources: ' + $json.sources}}"
+      },
+      "id": "notify-4",
+      "name": "Human Review Notification (Configure Slack/Email)",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        1060,
+        260
+      ],
+      "notes": "외부 Slack/이메일 인증은 사용자가 직접 연결해야 하며, 본 JSON은 n8n Import용 템플릿(미실행 상태)입니다."
+    }
+  ],
+  "connections": {
+    "Schedule / Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Call VentureLens Deterministic Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Call VentureLens Deterministic Agent": {
+      "main": [
+        [
+          {
+            "node": "Structure & Audit Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structure & Audit Output": {
+      "main": [
+        [
+          {
+            "node": "Human Review Notification (Configure Slack/Email)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "executionVerifiedInLiveN8n": false,
+    "project": "VentureLens AI",
+    "notice": "실제 n8n 서버 인스턴스에서 라이브 실행되지 않은 Import용 표준 JSON 템플릿입니다."
+  }
+}

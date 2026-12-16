@@ -1,0 +1,22 @@
+﻿round_id,company_id,company_name,stage,announced_date,amount,currency,amount_usd_m,post_valuation_usd_m,doosan_participated,investors,source_ids
+FR-001,cmp-contoro,Contoro Robotics,Series A,2025-03-25,12000000,USD,12.0,N/A,True,Doosan Investment (Lead)|Coupang|Amazon Industrial Innovation Fund|IMM Investment|SV Investment|KB Investment|Kakao Ventures|Future Play,SRC-003|SRC-004
+FR-002,cmp-pickle,Pickle Robot,Series B,2024-11-20,50000000,USD,50.0,N/A,False,Teradyne Robotics Ventures|Toyota Ventures|Ranpak|Third Kind VC|One Madison Group|Hyperplane|Catapult Ventures,SRC-005|SRC-006
+FR-003,cmp-dexterity,Dexterity,Series B,2021-10-13,140000000,USD,140.0,1400.0,False,Lightspeed Venture Partners|Kleiner Perkins|Obvious Ventures,SRC-008
+FR-004,cmp-dexterity,Dexterity,Growth,2025-03-11,95000000,USD,95.0,1650.0,False,Lightspeed Venture Partners|Sumitomo Corporation,SRC-007
+FR-005,cmp-mandro,Mandro,Pre-Series A,2024-07-09,1500000000,KRW,1.07,N/A,True,Doosan Investment|BA Partners|Capstone Partners|Meliora Partners,SRC-009
+FR-006,cmp-hurotics,Hurotics,Series A,2026-10-15,25000000000,KRW,17.86,N/A,True,Atinum Investment (리드)|Doosan Investment|Naver|Lotte|Daewoong,SRC-010
+FR-007,cmp-roai,ROAI,Series A,2026-04-29,13000000000,KRW,9.29,N/A,True,Doosan Investment (SI),SRC-011
+FR-008,cmp-superbai,Superb AI,Series C,2024-09-26,13500000000,KRW,9.64,N/A,True,Doosan Investment,SRC-012|SRC-030
+FR-009,cmp-femtometrix,FemtoMetrix,Series B,2019-07-22,12000000,USD,12.0,N/A,False,SK hynix|NASA/JPL,SRC-013
+FR-010,cmp-amilabs,AMI Labs,Seed,2026-03-09,1030000000,USD,1030.0,4530.0,True,"Cathay Capital|Nvidia|Samsung|Bezos Expeditions|Doosan / Doosan Investment (via SBVA, EUR 5.8M)",SRC-014|SRC-031
+FR-011,cmp-kyotofusion,Kyoto Fusioneering,Series D (1st Close Equity),2026-08-24,16720000000,JPY,109.87,N/A,True,"IMM Investment Japan Project Fund (Doosan, POSCO, Hyundai Motor)",SRC-015
+FR-012,cmp-flexcompute,Flexcompute,Series B,2021-11-29,22000000,USD,22.0,N/A,False,Coatue Management|GGV Capital|WI Harper,SRC-016
+FR-013,cmp-pi,Physical Intelligence (π),Series A,2024-11-04,400000000,USD,400.0,2400.0,False,Jeff Bezos|Thrive Capital|Lux Capital|OpenAI,SRC-019
+FR-014,cmp-pi,Physical Intelligence (π),Series B,2025-11-20,600000000,USD,600.0,5600.0,False,CapitalG|Thrive Capital,SRC-019
+FR-015,cmp-skild,Skild AI,Series C,2026-01-14,1400000000,USD,1400.0,14000.0,False,SoftBank|NVentures|Bezos Expeditions,SRC-020
+FR-016,cmp-figure,Figure AI,Series C,2025-09-16,1000000000,USD,1000.0,39000.0,False,Parkway VC|Brookfield|NVIDIA|Intel Capital|LG Technology Ventures|Salesforce,SRC-021
+FR-017,cmp-agility,Agility Robotics,SPAC PIPE (NASDAQ: AGLT),2026-11-05,201000000,USD,201.0,2500.0,False,Foxconn (PIPE Lead)|Churchill Capital Corp XI,SRC-022
+FR-018,cmp-rebellions,Rebellions,Series C,2025-09-01,250000000,USD,250.0,1400.0,False,Arm|Samsung,SRC-025
+FR-019,cmp-rebellions,Rebellions,Pre-IPO,2026-03-31,400000000,USD,400.0,2340.0,False,"National Growth Fund (2,500억)|KDB (500억)|Mirae Asset Financial Group (앵커)|IMM Investment",SRC-025
+FR-020,cmp-cfs,Commonwealth Fusion Systems,Late Stage Equity,2026-07-30,1000000000,USD,1000.0,N/A,False,NVentures|Google|Sovereign Wealth Funds,SRC-026|SRC-033
+FR-021,cmp-formenergy,Form Energy,Series G,2026-08-12,750000000,USD,750.0,2500.0,False,T. Rowe Price (리드)|Sequoia Capital|Janus Henderson|Franklin Templeton|Breakthrough Energy Ventures,SRC-027|SRC-034

@@ -1,0 +1,450 @@
+{
+  "fxReference": {
+    "baseDate": "2026-12-16",
+    "USD_TO_KRW": 1400,
+    "JPY_TO_KRW": 9.2,
+    "USD_TO_USD": 1.0,
+    "KRW_TO_USD": 0.00071429,
+    "JPY_TO_USD": 0.00657143,
+    "disclaimer": "통화가 다른 공개 투자 금액을 상대 비교하기 위한 참고 기준 환율(2026-12-16 기준)이며, 원문 발표 통화 및 금액을 항상 우선 표기합니다."
+  },
+  "verifiedDate": "2026-12-16",
+  "rounds": [
+    {
+      "roundId": "FR-001",
+      "companyId": "cmp-contoro",
+      "companyName": "Contoro Robotics",
+      "stage": "Series A",
+      "announcedDate": "2025-03-25",
+      "amount": 12000000,
+      "currency": "USD",
+      "amountUsdM": 12.0,
+      "postValuationUsdM": null,
+      "investors": [
+        "Doosan Investment (Lead)",
+        "Coupang",
+        "Amazon Industrial Innovation Fund",
+        "IMM Investment",
+        "SV Investment",
+        "KB Investment",
+        "Kakao Ventures",
+        "Future Play"
+      ],
+      "doosanParticipated": true,
+      "sourceIds": [
+        "SRC-003",
+        "SRC-004"
+      ]
+    },
+    {
+      "roundId": "FR-002",
+      "companyId": "cmp-pickle",
+      "companyName": "Pickle Robot",
+      "stage": "Series B",
+      "announcedDate": "2024-11-20",
+      "amount": 50000000,
+      "currency": "USD",
+      "amountUsdM": 50.0,
+      "postValuationUsdM": null,
+      "investors": [
+        "Teradyne Robotics Ventures",
+        "Toyota Ventures",
+        "Ranpak",
+        "Third Kind VC",
+        "One Madison Group",
+        "Hyperplane",
+        "Catapult Ventures"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-005",
+        "SRC-006"
+      ]
+    },
+    {
+      "roundId": "FR-003",
+      "companyId": "cmp-dexterity",
+      "companyName": "Dexterity",
+      "stage": "Series B",
+      "announcedDate": "2021-10-13",
+      "amount": 140000000,
+      "currency": "USD",
+      "amountUsdM": 140.0,
+      "postValuationUsdM": 1400.0,
+      "investors": [
+        "Lightspeed Venture Partners",
+        "Kleiner Perkins",
+        "Obvious Ventures"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-008"
+      ]
+    },
+    {
+      "roundId": "FR-004",
+      "companyId": "cmp-dexterity",
+      "companyName": "Dexterity",
+      "stage": "Growth",
+      "announcedDate": "2025-03-11",
+      "amount": 95000000,
+      "currency": "USD",
+      "amountUsdM": 95.0,
+      "postValuationUsdM": 1650.0,
+      "investors": [
+        "Lightspeed Venture Partners",
+        "Sumitomo Corporation"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-007"
+      ]
+    },
+    {
+      "roundId": "FR-005",
+      "companyId": "cmp-mandro",
+      "companyName": "Mandro",
+      "stage": "Pre-Series A",
+      "announcedDate": "2024-07-09",
+      "amount": 1500000000,
+      "currency": "KRW",
+      "amountUsdM": 1.07,
+      "postValuationUsdM": null,
+      "investors": [
+        "Doosan Investment",
+        "BA Partners",
+        "Capstone Partners",
+        "Meliora Partners"
+      ],
+      "doosanParticipated": true,
+      "sourceIds": [
+        "SRC-009"
+      ]
+    },
+    {
+      "roundId": "FR-006",
+      "companyId": "cmp-hurotics",
+      "companyName": "Hurotics",
+      "stage": "Series A",
+      "announcedDate": "2026-10-15",
+      "amount": 25000000000,
+      "currency": "KRW",
+      "amountUsdM": 17.86,
+      "postValuationUsdM": null,
+      "investors": [
+        "Atinum Investment (리드)",
+        "Doosan Investment",
+        "Naver",
+        "Lotte",
+        "Daewoong"
+      ],
+      "doosanParticipated": true,
+      "sourceIds": [
+        "SRC-010"
+      ]
+    },
+    {
+      "roundId": "FR-007",
+      "companyId": "cmp-roai",
+      "companyName": "ROAI",
+      "stage": "Series A",
+      "announcedDate": "2026-04-29",
+      "amount": 13000000000,
+      "currency": "KRW",
+      "amountUsdM": 9.29,
+      "postValuationUsdM": null,
+      "investors": [
+        "Doosan Investment (SI)"
+      ],
+      "doosanParticipated": true,
+      "sourceIds": [
+        "SRC-011"
+      ]
+    },
+    {
+      "roundId": "FR-008",
+      "companyId": "cmp-superbai",
+      "companyName": "Superb AI",
+      "stage": "Series C",
+      "announcedDate": "2024-09-26",
+      "amount": 13500000000,
+      "currency": "KRW",
+      "amountUsdM": 9.64,
+      "postValuationUsdM": null,
+      "investors": [
+        "Doosan Investment"
+      ],
+      "doosanParticipated": true,
+      "sourceIds": [
+        "SRC-012",
+        "SRC-030"
+      ]
+    },
+    {
+      "roundId": "FR-009",
+      "companyId": "cmp-femtometrix",
+      "companyName": "FemtoMetrix",
+      "stage": "Series B",
+      "announcedDate": "2019-07-22",
+      "amount": 12000000,
+      "currency": "USD",
+      "amountUsdM": 12.0,
+      "postValuationUsdM": null,
+      "investors": [
+        "SK hynix",
+        "NASA/JPL"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-013"
+      ]
+    },
+    {
+      "roundId": "FR-010",
+      "companyId": "cmp-amilabs",
+      "companyName": "AMI Labs",
+      "stage": "Seed",
+      "announcedDate": "2026-03-09",
+      "amount": 1030000000,
+      "currency": "USD",
+      "amountUsdM": 1030.0,
+      "postValuationUsdM": 4530.0,
+      "investors": [
+        "Cathay Capital",
+        "Nvidia",
+        "Samsung",
+        "Bezos Expeditions",
+        "Doosan / Doosan Investment (via SBVA, EUR 5.8M)"
+      ],
+      "doosanParticipated": true,
+      "sourceIds": [
+        "SRC-014",
+        "SRC-031"
+      ]
+    },
+    {
+      "roundId": "FR-011",
+      "companyId": "cmp-kyotofusion",
+      "companyName": "Kyoto Fusioneering",
+      "stage": "Series D (1st Close Equity)",
+      "announcedDate": "2026-08-24",
+      "amount": 16720000000,
+      "currency": "JPY",
+      "amountUsdM": 109.87,
+      "postValuationUsdM": null,
+      "investors": [
+        "IMM Investment Japan Project Fund (Doosan, POSCO, Hyundai Motor)"
+      ],
+      "doosanParticipated": true,
+      "sourceIds": [
+        "SRC-015"
+      ]
+    },
+    {
+      "roundId": "FR-012",
+      "companyId": "cmp-flexcompute",
+      "companyName": "Flexcompute",
+      "stage": "Series B",
+      "announcedDate": "2021-11-29",
+      "amount": 22000000,
+      "currency": "USD",
+      "amountUsdM": 22.0,
+      "postValuationUsdM": null,
+      "investors": [
+        "Coatue Management",
+        "GGV Capital",
+        "WI Harper"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-016"
+      ]
+    },
+    {
+      "roundId": "FR-013",
+      "companyId": "cmp-pi",
+      "companyName": "Physical Intelligence (π)",
+      "stage": "Series A",
+      "announcedDate": "2024-11-04",
+      "amount": 400000000,
+      "currency": "USD",
+      "amountUsdM": 400.0,
+      "postValuationUsdM": 2400.0,
+      "investors": [
+        "Jeff Bezos",
+        "Thrive Capital",
+        "Lux Capital",
+        "OpenAI"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-019"
+      ]
+    },
+    {
+      "roundId": "FR-014",
+      "companyId": "cmp-pi",
+      "companyName": "Physical Intelligence (π)",
+      "stage": "Series B",
+      "announcedDate": "2025-11-20",
+      "amount": 600000000,
+      "currency": "USD",
+      "amountUsdM": 600.0,
+      "postValuationUsdM": 5600.0,
+      "investors": [
+        "CapitalG",
+        "Thrive Capital"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-019"
+      ]
+    },
+    {
+      "roundId": "FR-015",
+      "companyId": "cmp-skild",
+      "companyName": "Skild AI",
+      "stage": "Series C",
+      "announcedDate": "2026-01-14",
+      "amount": 1400000000,
+      "currency": "USD",
+      "amountUsdM": 1400.0,
+      "postValuationUsdM": 14000.0,
+      "investors": [
+        "SoftBank",
+        "NVentures",
+        "Bezos Expeditions"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-020"
+      ]
+    },
+    {
+      "roundId": "FR-016",
+      "companyId": "cmp-figure",
+      "companyName": "Figure AI",
+      "stage": "Series C",
+      "announcedDate": "2025-09-16",
+      "amount": 1000000000,
+      "currency": "USD",
+      "amountUsdM": 1000.0,
+      "postValuationUsdM": 39000.0,
+      "investors": [
+        "Parkway VC",
+        "Brookfield",
+        "NVIDIA",
+        "Intel Capital",
+        "LG Technology Ventures",
+        "Salesforce"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-021"
+      ]
+    },
+    {
+      "roundId": "FR-017",
+      "companyId": "cmp-agility",
+      "companyName": "Agility Robotics",
+      "stage": "SPAC PIPE (NASDAQ: AGLT)",
+      "announcedDate": "2026-11-05",
+      "amount": 201000000,
+      "currency": "USD",
+      "amountUsdM": 201.0,
+      "postValuationUsdM": 2500.0,
+      "investors": [
+        "Foxconn (PIPE Lead)",
+        "Churchill Capital Corp XI"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-022"
+      ]
+    },
+    {
+      "roundId": "FR-018",
+      "companyId": "cmp-rebellions",
+      "companyName": "Rebellions",
+      "stage": "Series C",
+      "announcedDate": "2025-09-01",
+      "amount": 250000000,
+      "currency": "USD",
+      "amountUsdM": 250.0,
+      "postValuationUsdM": 1400.0,
+      "investors": [
+        "Arm",
+        "Samsung"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-025"
+      ]
+    },
+    {
+      "roundId": "FR-019",
+      "companyId": "cmp-rebellions",
+      "companyName": "Rebellions",
+      "stage": "Pre-IPO",
+      "announcedDate": "2026-03-31",
+      "amount": 400000000,
+      "currency": "USD",
+      "amountUsdM": 400.0,
+      "postValuationUsdM": 2340.0,
+      "investors": [
+        "National Growth Fund (2,500억)",
+        "KDB (500억)",
+        "Mirae Asset Financial Group (앵커)",
+        "IMM Investment"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-025"
+      ]
+    },
+    {
+      "roundId": "FR-020",
+      "companyId": "cmp-cfs",
+      "companyName": "Commonwealth Fusion Systems",
+      "stage": "Late Stage Equity",
+      "announcedDate": "2026-07-30",
+      "amount": 1000000000,
+      "currency": "USD",
+      "amountUsdM": 1000.0,
+      "postValuationUsdM": null,
+      "investors": [
+        "NVentures",
+        "Google",
+        "Sovereign Wealth Funds"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-026",
+        "SRC-033"
+      ]
+    },
+    {
+      "roundId": "FR-021",
+      "companyId": "cmp-formenergy",
+      "companyName": "Form Energy",
+      "stage": "Series G",
+      "announcedDate": "2026-08-12",
+      "amount": 750000000,
+      "currency": "USD",
+      "amountUsdM": 750.0,
+      "postValuationUsdM": 2500.0,
+      "investors": [
+        "T. Rowe Price (리드)",
+        "Sequoia Capital",
+        "Janus Henderson",
+        "Franklin Templeton",
+        "Breakthrough Energy Ventures"
+      ],
+      "doosanParticipated": false,
+      "sourceIds": [
+        "SRC-027",
+        "SRC-034"
+      ]
+    }
+  ]
+}

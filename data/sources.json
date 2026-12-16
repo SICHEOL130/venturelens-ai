@@ -1,0 +1,562 @@
+{
+  "verifiedDate": "2026-12-16",
+  "sources": [
+    {
+      "sourceId": "SRC-001",
+      "title": "두산인베스트먼트 공식 홈페이지 — 투자 분야 및 포트폴리오 현황",
+      "publisher": "두산인베스트먼트",
+      "url": "https://www.doosaninvest.com/",
+      "urlGranularity": "homepage_only",
+      "publishedDate": "2023-07-01",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "두산인베스트먼트 CVC 설립 목적, 5대 투자 분야, 공식 포트폴리오 등재 사실(Contoro, Hurotics, FemtoMetrix, AMI Labs, Kyoto Fusioneering, Flexcompute 등). 개별 투자 조건·금액은 별도 원문 출처 참조.",
+      "sourceType": "official_company",
+      "reliability": "High",
+      "verificationStatus": "partial_archive_only",
+      "companyIds": [
+        "cmp-contoro",
+        "cmp-hurotics",
+        "cmp-femtometrix",
+        "cmp-amilabs",
+        "cmp-kyotofusion",
+        "cmp-flexcompute"
+      ]
+    },
+    {
+      "sourceId": "SRC-002",
+      "title": "[두산인베스트먼트] 투자심사본부 RA 단기인턴 채용공고 (#14988)",
+      "publisher": "고려대학교 경영대학 경력개발센터",
+      "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view?no=14988",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-12-01",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "투자심사본부 RA 담당업무(시장·산업·기술 동향 조사, 스타트업 리서치, 투자심사 지원, LP 대상 산업분석 보고서, 뉴스클리핑)",
+      "sourceType": "official_posting",
+      "reliability": "High",
+      "verificationStatus": "verified_single_source",
+      "companyIds": []
+    },
+    {
+      "sourceId": "SRC-003",
+      "title": "Contoro Robotics Raises $12M in Series A Funding",
+      "publisher": "FinSMEs",
+      "url": "https://www.finsmes.com/2025/03/contoro-robotics-raises-12m-in-series-a-funding.html",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2025-03-25",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Contoro Robotics(미국 오스틴, 2022년 설립) Series A $12M(누적 $22M) 유치, 투자사: Doosan Investment(리드), Coupang, Amazon Industrial Innovation Fund, IMM Investment 등",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-contoro"
+      ]
+    },
+    {
+      "sourceId": "SRC-004",
+      "title": "Contoro Robotics Raises $12M Series A to Scale Truck Unloading Robots",
+      "publisher": "Robotics 24/7",
+      "url": "https://www.robotics247.com/article/contoro_robotics_raises_12m_series_a_to_scale_truck_unloading_robots",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2025-03-25",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "혼적(Multi-SKU) 바닥적재 컨테이너·트레일러 하역 자동화 및 Human-in-the-Loop AI·원격제어 결합 구조, 기존 투자사(SV, KB, Kakao Ventures, FuturePlay) 독립 교차 보도",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-contoro"
+      ]
+    },
+    {
+      "sourceId": "SRC-005",
+      "title": "Pickle Robot Closes $50 Million Series B Funding and Secures New Orders for 30+ Unload Robots",
+      "publisher": "GlobeNewswire (Pickle Robot Official Release)",
+      "url": "https://www.globenewswire.com/news-release/2024/11/20/2985324/0/en/Pickle-Robot-Closes-50-Million-Series-B-Funding-and-Secures-New-Orders-for-30-Unload-Robots.html",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2024-11-20",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Pickle Robot(미국 케임브리지, 2018년 설립) Series B $50M 유치 및 30대 이상 언로드 로봇 신규 수주, 투자사: Teradyne Robotics Ventures, Toyota Ventures, Ranpak, Third Kind VC, One Madison, Hyperplane, Catapult Ventures",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-pickle"
+      ]
+    },
+    {
+      "sourceId": "SRC-006",
+      "title": "Pickle Robot Gets Orders for Over 30 Unloading Systems, Plus $50M in Funding",
+      "publisher": "The Robot Report",
+      "url": "https://www.therobotreport.com/pickle-robot-gets-orders-for-over-30-unloading-systems-plus-50m-in-funding/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2024-11-20",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "물류 하역 고이직·고강도 노동 대체 및 실창고 데이터 학습 기반 Physical AI 모델 제3자 독립 교차 분석",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-pickle"
+      ]
+    },
+    {
+      "sourceId": "SRC-007",
+      "title": "AI-Powered Industrial Robotics Startup Dexterity Raises $95M at $1.65B Valuation",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2025/03/11/ai-powered-industrial-robotics-startup-dexterity-raises-95m/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2025-03-11",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Dexterity(미국 레드우드시티, 2017년 설립, CEO Samir Menon) 2025-03-11 $95M 투자 유치(기업가치 $1.65B, 누적 약 $300M), Lightspeed·Sumitomo 공동 리드, 양팔 모바일 매니퓰레이터 Mech(최대 60kg) 및 고객사 FedEx·UPS·GXO",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-dexterity"
+      ]
+    },
+    {
+      "sourceId": "SRC-008",
+      "title": "Dexterity Announces US$140M in New Funding ($1.4B Valuation)",
+      "publisher": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20211013005190/en/Dexterity-Announces-US140M-in-New-Funding",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2021-10-13",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Dexterity 2021-10-13 Series B $140M(기업가치 $1.4B) 유치 및 기존 창고 인프라 변경 없는 Physical AI 피킹·패킹·팔레타이징 상용화 공식 보도자료",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-dexterity"
+      ]
+    },
+    {
+      "sourceId": "SRC-009",
+      "title": "'로봇 손' 스타트업 만드로, 프리A 투자 유치 (15억 원)",
+      "publisher": "ZDNet Korea",
+      "url": "https://zdnet.co.kr/view/?no=20240709091807",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2024-07-09",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "만드로(2015년 설립, 이상호 대표) 2024-07-09 프리시리즈A 15억 원 투자 유치, 참여사: 두산인베스트먼트, 비에이파트너스, 캡스톤파트너스, 멜리오라파트너스. CES 2024 최고혁신상 수상",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-mandro"
+      ]
+    },
+    {
+      "sourceId": "SRC-010",
+      "title": "휴로틱스, 250억원 시리즈 A 투자 유치…웨어러블 로봇 사업 확대",
+      "publisher": "로봇신문",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=42152",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-10-15",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "휴로틱스(중앙대 이기욱 교수 창업) 2026-10-15 250억 원 시리즈A 유치(누적 335억 원 돌파). 에이티넘 리드, 두산인베스트먼트 후속투자, 네이버·롯데·대웅 SI 합류. 소프트 엑소슈트 H-Medi 상용화",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-hurotics"
+      ]
+    },
+    {
+      "sourceId": "SRC-011",
+      "title": "ROAI, 130억 시리즈 A 투자 유치…AI 팩토리 판 키운다",
+      "publisher": "블로터 (Bloter)",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=643198",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-04-29",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "로아이(ROAI, 홍석의 대표, 현대차 사내벤처 분사) 2026-04-29 130억 원 시리즈A 유치, 두산인베스트먼트 SI 합류. 자율제조 로봇 경로계획 플랫폼 XELO 개발",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-roai"
+      ]
+    },
+    {
+      "sourceId": "SRC-012",
+      "title": "두산·현대차·삼성도 인정했다…슈퍼브에이아이, '135억' 신규 투자 유치 성공",
+      "publisher": "ZDNet Korea",
+      "url": "https://zdnet.co.kr/view/?no=20240926084650",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2024-09-26",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "슈퍼브에이아이(2018년 설립, 김현수 대표) 2024-09-26 시리즈C 135억 원 유치, 두산인베스트먼트 주요 투자 참여. 슈퍼브 플랫폼 및 산업용 비전 파운데이션 모델 ZERO 제공",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-superbai"
+      ]
+    },
+    {
+      "sourceId": "SRC-013",
+      "title": "FemtoMetrix News & Announcements — Optical Metrology & Series B ($12M) Archive",
+      "publisher": "FemtoMetrix Official",
+      "url": "https://www.femtometrix.com/news",
+      "urlGranularity": "product_or_archive",
+      "publishedDate": "2019-07-22",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "FemtoMetrix(미국 어바인, 2011년 설립) 비파괴 광학 웨이퍼 결함 계측(Harmonic 시리즈), Series B 약 $12M(2019-07-22 완료, SK hynix·NASA/JPL 등). 개별 보도자료 딥링크 및 두산인베스트먼트 개별 집행 금액·일자는 공식 미공개(N/A).",
+      "sourceType": "official_company",
+      "reliability": "Medium",
+      "verificationStatus": "partial_archive_only",
+      "companyIds": [
+        "cmp-femtometrix"
+      ]
+    },
+    {
+      "sourceId": "SRC-014",
+      "title": "Yann LeCun's AMI Labs Raises $1.03B to Build World Models",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03b-to-build-world-models/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-03-09",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "AMI Labs(프랑스 파리, Yann LeCun 창업) 2026-03-09 $1.03B 시드 라운드 공식 발표(Pre-money $3.5B / Post-money 약 $4.53B). JEPA 기반 월드모델 개발",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-amilabs"
+      ]
+    },
+    {
+      "sourceId": "SRC-015",
+      "title": "Kyoto Fusioneering Secures JPY 25.72 Billion to Build the Systems Every Fusion Power Plant Will Need",
+      "publisher": "Kyoto Fusioneering Official Newsroom",
+      "url": "https://kyotofusioneering.com/en/news/kyoto-fusioneering-secures-jpy-25-72-billion-to-build-the-systems-every-fusion-power-plant-will-need",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-08-24",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Kyoto Fusioneering(일본 도쿄/교토, 2019년 설립) 2026-08-24 Series D 1차 클로징 총 JPY 257.2억(신규 지분 JPY 167.2억 + 크레딧·대출한도 JPY 90억). 두산·포스코·현대차(IMM Investment Japan 펀드) 참여",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-kyotofusion"
+      ]
+    },
+    {
+      "sourceId": "SRC-016",
+      "title": "Flexcompute Raises $22M to Accelerate Industrial R&D With Advanced Engineering Computing",
+      "publisher": "GlobeNewswire (Flexcompute Official Release)",
+      "url": "https://www.globenewswire.com/news-release/2021/11/29/2342395/0/en/Flexcompute-Raises-22M-to-Accelerate-Industrial-R-D-With-Advanced-Engineering-Computing.html",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2021-11-29",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Flexcompute(미국 보스턴, 2019년 설립) 2021-11-29 Series B $22M 공식 보도자료(Coatue 등 참여). 두산인베스트먼트는 공식 포트폴리오(SRC-001)에 등재되어 있으나 개별 참여 라운드 금액·일자는 미공개(N/A)이며 단독 원문 릴리즈 기준으로 관리.",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_single_source",
+      "companyIds": [
+        "cmp-flexcompute"
+      ]
+    },
+    {
+      "sourceId": "SRC-017",
+      "title": "DHL Group Signs MOU with Boston Dynamics for 1,000-Robot Stretch Deployment",
+      "publisher": "Boston Dynamics Official Newsroom",
+      "url": "https://bostondynamics.com/news/dhl-group-signs-mou-for-1000-robot-deployment/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2025-05-14",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Boston Dynamics(미국 월섬, 1992년 설립, 현대자동차그룹 자회사) 상용 창고 하역 로봇 Stretch의 글로벌 물류사 DHL 1,000대 배치 확대 MOU 공식 보도자료",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-bostondynamics"
+      ]
+    },
+    {
+      "sourceId": "SRC-018",
+      "title": "Symbotic Inc. (NASDAQ: SYM) SEC Form 10-K Annual Report (FY2026, Accession 0001837240-26-000049)",
+      "publisher": "U.S. SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/0001837240-26-000049-index.htm",
+      "urlGranularity": "official_filing",
+      "publishedDate": "2026-11-23",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Symbotic(NASDAQ: SYM) SEC Form 10-K 직접 공시(Accession 0001837240-26-000049, 2026-11-23 제출): FY2025 매출 $2,247M·GAAP 순손실 $(56.9)M, FY2026 매출 $2,804.9M($2.80B)·연결 GAAP 순이익 $132.8M(보통주 귀속 $27.57M, 첫 연간 GAAP 흑자)",
+      "sourceType": "regulatory_filing",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-symbotic"
+      ]
+    },
+    {
+      "sourceId": "SRC-019",
+      "title": "Physical Intelligence Raises $600M to Advance Robot Foundation Models",
+      "publisher": "The Robot Report",
+      "url": "https://www.therobotreport.com/physical-intelligence-raises-600m-to-advance-robot-foundation-models/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2025-11-20",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Physical Intelligence(미국 샌프란시스코, 2024년 설립) 2025-11-20 Series B $600M 유치(기업가치 $5.6B, CapitalG 리드). 이전 2024-11-04 Series A $400M($2.4B 밸류, Bezos·Thrive·Lux)",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-pi"
+      ]
+    },
+    {
+      "sourceId": "SRC-020",
+      "title": "Skild AI Announces $1.4B Series C at Over $14B Valuation",
+      "publisher": "Skild AI Official Blog",
+      "url": "https://www.skild.ai/blogs/series-c",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-01-14",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Skild AI(미국 피츠버그, 2023년 설립) 2026-01-14 Series C $1.4B 유치 및 기업가치 $14B 초과($14B+) 공식 발표. SoftBank 리드, NVentures·Bezos Expeditions 등 참여",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-skild"
+      ]
+    },
+    {
+      "sourceId": "SRC-021",
+      "title": "Figure Exceeds $1B in Series C Funding at $39B Post-Money Valuation",
+      "publisher": "Figure AI Official Newsroom",
+      "url": "https://www.figure.ai/news/series-c",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2025-09-16",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Figure AI(미국 산호세, 2022년 설립) 2025-09-16 Series C $1B+ 유치 및 Post-Money $39B 밸류에이션 공식 발표. Parkway VC 리드, Brookfield·NVIDIA·Intel Capital·LG Technology Ventures·Salesforce 등 참여",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-figure"
+      ]
+    },
+    {
+      "sourceId": "SRC-022",
+      "title": "Churchill Capital XI Shareholders Approve $2.5B Agility Robotics Humanoid SPAC",
+      "publisher": "The Robot Report",
+      "url": "https://www.therobotreport.com/churchill-capital-xi-shareholders-approve-2-5b-agility-robotics-humanoid-spac/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-11-05",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Agility Robotics(미국 세일럼, 2015년 설립) Churchill Capital Corp XI SPAC 합병(2026-11-02 주주 승인, 2026-11-05 Nasdaq: AGLT 상장 개시). Pre-money $2.5B, Foxconn 리드 $201M PIPE 포함 총 약 $465M 조달",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-agility"
+      ]
+    },
+    {
+      "sourceId": "SRC-023",
+      "title": "삼성전자, '로봇 벤처' 레인보우로보틱스 자회사로 편입 (콜옵션 2,675억 원 행사)",
+      "publisher": "한겨레",
+      "url": "https://www.hani.co.kr/arti/economy/economy_general/1175652.html",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2024-12-31",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "삼성전자 2024-12-31 레인보우로보틱스 1차 콜옵션 행사(약 2,675억 원, 지분 35% 최대주주) 및 2025-03 공정위 기업결합 승인 연결 자회사 편입 완료",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-rainbow"
+      ]
+    },
+    {
+      "sourceId": "SRC-024",
+      "title": "마키나락스, 코스닥 상장 예비심사 통과 및 2026년 5월 상장",
+      "publisher": "인공지능신문 / 서울경제",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=38878",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-05-15",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "마키나락스(한국 서울, 2017년 설립) 산업용 AI 플랫폼 Runway 운영, 상장 전 누적 약 400억~530억 원 조달 후 2026년 5월 KOSDAQ 상장 완료",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-makinarocks"
+      ]
+    },
+    {
+      "sourceId": "SRC-025",
+      "title": "Rebellions Closes $400 Million Pre-IPO and Launches REBELRack and REBELPod",
+      "publisher": "Rebellions Official Newsroom",
+      "url": "https://rebellions.ai/newsroom/rebellions-closes-400-million-pre-ipo-and-launches-rebelrack-and-rebelpod-to-accelerate-global-expansion/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-03-31",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "리벨리온(한국 성남, 2020년 설립) 2026-03-31 Pre-IPO 약 6,400억 원($400M) 완료, 기업가치 약 3조 4,000억 원(약 $2.34B). 국민성장펀드(2,500억)·산업은행(500억)·미래에셋 앵커 등 참여",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-rebellions"
+      ]
+    },
+    {
+      "sourceId": "SRC-026",
+      "title": "Commonwealth Fusion Systems Raises Another $1 Billion, Bringing Total Capital Raised to $4 Billion",
+      "publisher": "Commonwealth Fusion Systems Official Newsroom",
+      "url": "https://cfs.energy/news-and-media/commonwealth-fusion-systems-raises-another-1-billion-bringing-total-capital-raised-to-4-billion/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-07-30",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Commonwealth Fusion Systems(미국 데븐스, 2018년 설립) 2026-07-30 추가 $1B 지분 조달 공식 원문 발표로 누적 $4.0B 달성(앞서 2025-08-28 Series B2 $863M)",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-cfs"
+      ]
+    },
+    {
+      "sourceId": "SRC-027",
+      "title": "Form Energy Secures $750M in Series G Financing",
+      "publisher": "Form Energy Official Newsroom",
+      "url": "https://formenergy.com/form-energy-secures-750m-in-series-g-financing/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-08-12",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Form Energy(미국 서머빌, 2017년 설립) 2026-08-12 Series G $750M 공식 원문 발표(T. Rowe Price 리드, Sequoia·Janus Henderson·Franklin Templeton 신규 참여, 누적 $2B+, 기업가치 약 $2.5B). 이전 Series F $405M(2024-10-09)",
+      "sourceType": "official_release",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-formenergy"
+      ]
+    },
+    {
+      "sourceId": "SRC-028",
+      "title": "Mobile Robots Market Outpaces Fixed Automation with 19% Annual Growth to 2030",
+      "publisher": "Interact Analysis",
+      "url": "https://interactanalysis.com/news/mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2025-07-01",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "글로벌 창고 모바일 로봇(AGV/AMR) 시장 2024년 약 $4.9B → 2030년 $14.0B(연평균 ~19% 성장) 전망 및 광의 창고 자동화 시장 비교",
+      "sourceType": "research_report",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": []
+    },
+    {
+      "sourceId": "SRC-029",
+      "title": "두산에너빌리티, 美 빅테크향 380MW 가스터빈 첫 수출 및 두산그룹 3대 사업 축 현황",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4382606",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-06-01",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "두산에너빌리티 미국 빅테크향 가스터빈 첫 수출·SMR·원전, 두산로보틱스 원엑시아 인수 결의(2025-07-28)·NVIDIA 에이전틱 OS, 두산밥캣 잡사이트 AI, 두산테스나·전자BG 반도체 사업 현황",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": []
+    },
+    {
+      "sourceId": "SRC-030",
+      "title": "슈퍼브에이아이, 135억 규모 시리즈C 투자 유치 (교차 보도)",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/news/it/11125741",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2024-09-26",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "슈퍼브에이아이 2024-09-26 135억 원 시리즈C 투자 유치 및 두산 참여 제3자 교차 보도",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-superbai"
+      ]
+    },
+    {
+      "sourceId": "SRC-031",
+      "title": "Doosan Invests EUR 5.8 Million in Yann LeCun-Founded AI Startup AMI Labs",
+      "publisher": "TheElec",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=5799",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-03-11",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "두산그룹(㈜두산·두산인베스트먼트) SBVA 프로젝트 펀드 경유 AMI Labs EUR 5.8M(약 99억 원) 투자 참여 독립 교차 보도",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-amilabs"
+      ]
+    },
+    {
+      "sourceId": "SRC-032",
+      "title": "Stretch Helps Gap Inc. Deliver for Its Customers (Commercial Case Study)",
+      "publisher": "Boston Dynamics Official",
+      "url": "https://bostondynamics.com/resources/gap-case-study/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2024-05-01",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Boston Dynamics Stretch의 대형 리테일 고객사 Gap 물류센터 상용 배치 사례 및 최대 50lbs(22.7kg) 박스 처리 성능",
+      "sourceType": "official_company",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-bostondynamics"
+      ]
+    },
+    {
+      "sourceId": "SRC-033",
+      "title": "Commonwealth Fusion Systems Raises $863M Series B2 (2025-08-28) & Additional $1B Coverage",
+      "publisher": "World Nuclear News",
+      "url": "https://world-nuclear-news.org/articles/commonwealth-fusion-systems-raises-a-further-usd1-billion",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-08-03",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "CFS 2025-08-28 Series B2 $863M 및 2026-07-30 추가 $1B 조달(누적 $4B) 제3자 독립 교차 보도",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-cfs"
+      ]
+    },
+    {
+      "sourceId": "SRC-034",
+      "title": "Form Energy Raises $750M to Build More 100-Hour Batteries for the Grid",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/08/12/form-energy-raises-750m-to-build-more-100-hour-batteries-for-the-grid/",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-08-12",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "Form Energy 2026-08-12 Series G $750M(누적 $2B+, 기업가치 약 $2.5B) 및 Google·Xcel Energy·Crusoe 상용 프로젝트 제3자 독립 교차 보도",
+      "sourceType": "third_party_media",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": [
+        "cmp-formenergy"
+      ]
+    },
+    {
+      "sourceId": "SRC-035",
+      "title": "Robotic Picking Market Forecast to Almost Triple in Size by 2030",
+      "publisher": "Interact Analysis",
+      "url": "https://interact-analysis.prezly.com/robotic-picking-market-forecast-to-almost-triple-in-size-by-2030",
+      "urlGranularity": "direct_article",
+      "publishedDate": "2026-08-20",
+      "verifiedDate": "2026-12-16",
+      "supportedFacts": "글로벌 로봇 피킹(Robotic Picking) 시장 2025년 $1.7B(+28% YoY) → 2030년 $4.6B 전망 공식 원문 발표(2026-08-20)",
+      "sourceType": "research_report",
+      "reliability": "High",
+      "verificationStatus": "verified_cross_checked",
+      "companyIds": []
+    }
+  ]
+}
